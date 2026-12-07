@@ -1,10 +1,10 @@
-# ERP Assist AI – Intelligent Oracle Fusion Support Assistant
+# ERP Assist AI
 
 Building AI course project
 
 ## Summary
 
-ERP Assist AI is a proposed AI-powered support assistant that helps Oracle Fusion ERP users understand errors, find relevant troubleshooting guidance and resolve routine issues faster. It combines machine learning, natural language processing and document retrieval.
+ERP Assist AI is an AI-powered support assistant designed to help Oracle Fusion ERP users understand error messages, identify potential causes and find relevant troubleshooting solutions using natural language processing and machine learning.
 
 ## Background
 
